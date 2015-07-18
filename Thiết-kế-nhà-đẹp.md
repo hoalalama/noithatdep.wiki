@@ -1,0 +1,8 @@
+Công ty tư vấn [Thiết kế nhà đẹp](http://thicongnoithathd.com/dich-vu/thiet-ke-nha-dep/) Tp. HCM. Chúng tôi với đội ngũ kỹ sư, kiến trúc sư  giàu kinh nghiệm đang tư vấn xây dựng, thiết kế nhà, thi công nhà đẹp, hoàn thiện nội thất cho nhiều căn nhà căn hộ, biệt thự  tại Hồ Chí Minh, Bình Dương, Đồng Nai, Đà Nẵng, Hà Nội và hàng nhiều tỉnh thành trên khắp Việt Nam.
+
+Homedesign360 đã hoàn thiệt hệ thống thiết kế nhà đẹp của mình từ khâu sản xuất nguyên vật liệu, đến đội ngũ chuyên gia tư vấn thiết kế nhà, đội ngũ nhân viên thi công từng hạng mục, và đội ngũ hoàn thiện nội thất. Chúng tôi sẽ cho bạn một kiến trúc nhà đẹp và khoa học, với nhiều mẫu thiết kế cho từng khu đất, từng căn hộ, như thiết kế nhà ống, căn hộ chung cư, thiết kế biệt thự…
+
+Để hình thành một căn nhà đẹp, một căn hộ đẹp hay đơn giản là từng căn phòng, đó là sự tổng hòa của rất nhiều yếu tố khác nhau, như vị trí căn nhà, diện tích, vật liệu xây dựng, sự mong muốn của gia chủ, không gian bên ngoài, không gian bên trong, có rất nhiều yếu tố thẩm mỹ khác nhau để thiết kế xây dựng nhà đẹp, khoa học, một không gian sống đích thực. Một căn nhà là nơi sinh sống là nền tảng của gia đình và cả tương lai sau này, vì vậy việc lựa chọn thiết kế nhà đẹp cho gia chủ bao giờ cũng phải được kết nối giữa người nhà và các kiến trúc sư, công năng công dụng của từng căn phòng không chỉ về mặt thẩm mỹ và còn là hiệu quả sử  dụng cao nhất. Đây mới gọi là nhà đẹp về mặt giá trị sử dụng.
+
+Tổng hợp số mẫu nhà đẹp theo kiểu biệt thự hay là nguyên bản biệt thự hiện đại mà chúng tôi đã hoàn thiện:
+Chúng tôi đã thiết kế nhiều mẫu nhà theo phong cách biệt thự. Mẫu sân thượng và sân vườn, nơi thư giãn tuyệt vời.
